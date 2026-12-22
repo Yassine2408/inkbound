@@ -1,0 +1,18 @@
+name: Publish game
+on:
+  push:
+    branches: [game-upload]
+permissions:
+  contents: write
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Join the pieces, check them, publish the zip
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          cat part* > Inkbound-Windows.zip
+          echo "5ea375d54804906152420047e11b92d9db147afcec0659d2bd692c171d790a9f  Inkbound-Windows.zip" | sha256sum -c
+          gh release create v1.0 Inkbound-Windows.zip --target main --title "Inkbound, Chapter 1" --notes "A game by GLIITCH. Windows 10 or 11. Download Inkbound-Windows.zip, extract it, then open Inkbound.exe."
