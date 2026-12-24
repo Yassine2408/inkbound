@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Read Inkbound</title><meta name="description" content="Read the Inkbound manga online, free."><meta name="author" content="GLIITCH"><link rel="icon" href="icon.png">
+<style>
+:root{--ink:#0b0b0d;--paper:#fbfaf5;--red:#e0301e;--bg:#e9e6dc;--fg:var(--ink);--bar:58px}
+.dark{--bg:#0b0b0d;--fg:var(--paper)}
+*{box-sizing:border-box}html{color-scheme:light}body{margin:0;background:var(--bg);color:var(--fg);font:17px/1.5 "Segoe UI",system-ui,sans-serif;min-height:100vh}
+.bar{position:sticky;top:0;z-index:5;height:var(--bar);display:flex;align-items:center;gap:10px;padding:0 14px;background:var(--ink);color:var(--paper);transition:transform .25s}
+.bar a{color:inherit;text-decoration:none;font:26px/1 Impact,"Arial Black",sans-serif;text-transform:uppercase}
+.bar select,.bar button{font:inherit;font-size:16px;height:40px;padding:0 12px;border:2px solid var(--paper);border-radius:0;background:var(--ink);color:var(--paper);cursor:pointer;min-width:0}
+.bar select{flex:0 1 330px;text-overflow:ellipsis}.bar button{flex:none;white-space:nowrap}#num{white-space:nowrap}.bar .gap{flex:1}.bar button:hover{background:var(--paper);color:var(--ink)}
+:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+#stage{position:relative;height:calc(100vh - var(--bar) - 44px);height:calc(100dvh - var(--bar) - 44px);display:flex;justify-content:center;align-items:center;padding:12px;user-select:none;touch-action:pan-y pinch-zoom}
+#stage img{display:block;max-height:100%;max-width:100%;min-width:0;object-fit:contain}
+#stage.two img{max-width:50%}
+.turn{position:absolute;top:0;bottom:0;width:32%;border:0;background:none;cursor:pointer;color:var(--fg);font-size:0;padding:0}
+.turn:after{content:"";position:absolute;top:50%;width:18px;height:18px;border:solid var(--fg);border-width:0 0 5px 5px;transform:translateY(-50%) rotate(45deg);opacity:.35}
+.turn:hover:after{opacity:1;border-color:var(--red)}#prev{left:0}#prev:after{left:20px}#next{right:0}#next:after{right:20px;transform:translateY(-50%) rotate(225deg)}.turn[hidden]{display:none}
+.foot{height:44px;display:flex;align-items:center;justify-content:center;gap:14px;padding:0 14px;font-variant-numeric:tabular-nums}.foot input{flex:0 1 420px;accent-color:var(--red);min-width:0}
+#strip{max-width:860px;margin:0 auto;padding:12px 0}#strip img{display:block;width:100%;height:auto;aspect-ratio:2/3;margin-bottom:10px}
+.scroll #stage,.scroll .foot{display:none}body:not(.scroll) #strip{display:none}
+.end{width:min(560px,100%);margin:auto;text-align:center;padding:24px}.end h2{font:clamp(38px,8vw,62px)/1.05 Impact,"Arial Black",sans-serif;text-transform:uppercase;margin:0 0 12px}.end p{margin:0 0 24px}
+.btn{display:inline-block;margin:6px;background:var(--red);color:#fff;font:24px/1 Impact,"Arial Black",sans-serif;text-transform:uppercase;padding:15px 24px;border:4px solid var(--ink);outline:2px solid var(--paper);text-decoration:none}.btn.b{background:var(--ink)}.btn:hover{background:var(--paper);color:var(--ink)}
+#stage .end{position:relative;z-index:2}
+@media(max-width:620px){.bar{gap:8px;padding:0 10px}.bar a{font-size:21px}.bar button,.bar select{font-size:15px;padding:0 8px}#stage{padding:4px}.turn:after{display:none}#full{display:none}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style></head><body>
+<nav class="bar"><a href="index.html">Inkbound</a><select id="chap" aria-label="Chapter"></select><span class="gap"></span><button id="mode"></button><button id="full">Full screen</button></nav>
+<main><div id="stage"><button class="turn" id="prev">Previous page</button><button class="turn" id="next">Next page</button></div><div id="strip"></div></main>
+<div class="foot"><input id="slide" type="range" min="0" aria-label="Page"><span id="num" aria-live="polite"></span></div>
+<noscript><p style="padding:24px">The reader needs JavaScript. The pages are also here as pictures: <a href="manga/c1_00.jpg">Chapter 1</a>, <a href="manga/c2_00.jpg">Chapter 2</a>.</p></noscript>
+<script src="manga/manga.js"></script>
+<script>
+const $=i=>document.getElementById(i),B=window.MANGA.chapters,store={get(k){try{return localStorage.getItem('inkbound.'+k)}catch(e){return null}},set(k,v){try{localStorage.setItem('inkbound.'+k,v)}catch(e){}}};
+const ZIP='https://github.com/Yassine2408/inkbound/releases/latest/download/Inkbound-Windows.zip';
+let q=new URLSearchParams(location.search),ci=Math.max(0,B.findIndex(c=>c.id===q.get('c'))),at=0,scroll=store.get('mode')==='scroll';
+B.forEach((c,i)=>$('chap').add(new Option(c.title+': '+c.subtitle,i)));
+const C=()=>B[ci],N=()=>C().pages.length,wide=()=>innerWidth>innerHeight*1.05&&innerWidth>900;
+// a cover stands alone, the other pages lie open two by two on a wide screen
+const first=n=>!wide()||n<=0||n>=N()?n:n-(n+1)%2;
+const shown=()=>at>=N()?[]:wide()&&at>0&&at+1<N()?[at,at+1]:[at];
+function pic(p,lazy){const i=new Image(1280,1920);i.alt=p.alt;if(lazy)i.loading='lazy';i.src=p.src;i.draggable=false;return i}
+function end(){const d=document.createElement('div'),n=B[ci+1];d.className='end';d.innerHTML='<h2></h2><p></p>';d.children[0].textContent='End of '+C().title;d.children[1].textContent=n?'The story goes on.':'The next chapter is still being drawn.';
+ if(n){const a=document.createElement('a');a.className='btn';a.href='read.html?c='+n.id;a.textContent='Read '+n.title;d.append(a)}
+ const g=document.createElement('a');g.className='btn'+(n?' b':'');g.href=ZIP;g.textContent='Play it yourself';d.append(g);return d}
+function draw(){const s=$('stage');s.querySelectorAll('img,.end').forEach(e=>e.remove());const v=shown();s.classList.toggle('two',v.length>1);if(v.length)v.forEach(i=>s.insertBefore(pic(C().pages[i]),$('next')));else s.append(end());
+ $('prev').hidden=at<=0;$('next').hidden=at>=N();$('slide').max=N();$('slide').value=at;$('num').textContent=v.length?(v.length>1?(v[0]+1)+' and '+(v[1]+1):v[0]+1)+' / '+N():'The end';
+ store.set('at.'+C().id,at);store.set('last',C().id);for(const i of [at+1,at+2,at+3])if(C().pages[i])new Image().src=C().pages[i].src}
+function go(n){at=first(Math.max(0,Math.min(N(),n)));draw()}
+const next=()=>{if(at<N())go(at+(shown().length||1))},prev=()=>{if(at>0)go(wide()?(at===1?0:at>=N()?N()-1:at-2):at-1)};
+function strip(){const s=$('strip');s.replaceChildren(...C().pages.map(p=>pic(p,true)),end())}
+function mode(){document.body.classList.toggle('scroll',scroll);$('mode').textContent=scroll?'Turn pages':'Scroll';if(scroll){strip();const e=$('strip').children[Math.min(at,N())];if(at>0&&e)e.scrollIntoView();else scrollTo(0,0)}else{$('strip').replaceChildren();go(at)}}
+function open(i,n){ci=i;$('chap').value=i;document.body.classList.toggle('dark',!!C().dark);document.title='Inkbound, '+C().title;at=0;at=first(Math.min(n||0,N()-1));mode()}
+$('chap').onchange=e=>{const i=+e.target.value;history.replaceState(null,'','?c='+B[i].id);open(i,0)};
+$('next').onclick=next;$('prev').onclick=prev;$('slide').oninput=e=>go(+e.target.value);$('mode').onclick=()=>{scroll=!scroll;store.set('mode',scroll?'scroll':'pages');mode()};
+$('full').onclick=()=>document.fullscreenElement?document.exitFullscreen():document.documentElement.requestFullscreen&&document.documentElement.requestFullscreen();
+addEventListener('keydown',e=>{if(scroll||e.target.matches('select,input')||e.ctrlKey||e.altKey||e.metaKey)return;if(e.key==='ArrowRight'||e.key===' '&&!e.target.matches('button,a')){e.preventDefault();next()}else if(e.key==='ArrowLeft'){e.preventDefault();prev()}else if(e.key==='Home')go(0);else if(e.key==='End')go(N()-1)});
+let sx=null,sy=0;$('stage').addEventListener('touchstart',e=>{sx=e.touches.length===1&&(!window.visualViewport||visualViewport.scale<1.05)?e.touches[0].clientX:null;sy=e.touches[0].clientY},{passive:true});
+$('stage').addEventListener('touchend',e=>{if(sx===null)return;const dx=e.changedTouches[0].clientX-sx,dy=e.changedTouches[0].clientY-sy;sx=null;if(Math.abs(dx)>45&&Math.abs(dx)>Math.abs(dy)*1.4)dx<0?next():prev()},{passive:true});
+addEventListener('scroll',()=>{if(!scroll)return;const k=[...$('strip').children].findIndex(e=>e.getBoundingClientRect().bottom>innerHeight*.4);if(k>=0&&k!==at){at=k;store.set('at.'+C().id,k);store.set('last',C().id)}},{passive:true});
+let w=wide();addEventListener('resize',()=>{if(wide()!==w){w=wide();if(!scroll)go(at)}});
+open(ci,q.has('p')?+q.get('p')-1:+(store.get('at.'+B[ci].id)||0));
+</script></body></html>
