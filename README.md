@@ -1,5 +1,5 @@
 # Inkbound
 
-Fight inside your own manga. A game by GLIITCH. Free Windows demo of Chapter 1.
+Fight inside your own manga. Free Windows demo, Chapters 1 and 2.
 
 **Play it:** https://yassine2408.github.io/inkbound/
