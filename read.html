@@ -28,13 +28,13 @@
 <nav class="bar"><a href="index.html">Inkbound</a><select id="chap" aria-label="Chapter"></select><span class="gap"></span><button id="mode"></button><button id="full">Full screen</button></nav>
 <main><div id="stage"><button class="turn" id="prev">Previous page</button><button class="turn" id="next">Next page</button></div><div id="strip"></div></main>
 <div class="foot"><input id="slide" type="range" min="0" aria-label="Page"><span id="num" aria-live="polite"></span></div>
-<noscript><p style="padding:24px">The reader needs JavaScript. The pages are also here as pictures: <a href="manga/c1_00.jpg">Chapter 1</a>, <a href="manga/c2_00.jpg">Chapter 2</a>.</p></noscript>
+<noscript><p style="padding:24px">The reader needs JavaScript. The pages are also here as pictures: <a href="manga/c1_cov.jpg">Chapter 1</a>, <a href="manga/c2_cov.jpg">Chapter 2</a>.</p></noscript>
 <script src="manga/manga.js"></script>
 <script>
 const $=i=>document.getElementById(i),B=window.MANGA.chapters,store={get(k){try{return localStorage.getItem('inkbound.'+k)}catch(e){return null}},set(k,v){try{localStorage.setItem('inkbound.'+k,v)}catch(e){}}};
 const ZIP='https://github.com/Yassine2408/inkbound/releases/latest/download/Inkbound-Windows.zip';
 let q=new URLSearchParams(location.search),ci=Math.max(0,B.findIndex(c=>c.id===q.get('c'))),at=0,scroll=store.get('mode')==='scroll';
-B.forEach((c,i)=>$('chap').add(new Option(c.title+': '+c.subtitle,i)));
+B.forEach((c,i)=>$('chap').add(new Option(c.title,i)));
 const C=()=>B[ci],N=()=>C().pages.length,wide=()=>innerWidth>innerHeight*1.05&&innerWidth>900;
 // a cover stands alone, the other pages lie open two by two on a wide screen
 const first=n=>!wide()||n<=0||n>=N()?n:n-(n+1)%2;
