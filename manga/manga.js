@@ -68,8 +68,32 @@ window.MANGA = {
      "alt": "The Rival's sword stops before Ryo's chest. A memory: a child draws the Rival's face, half done, then switches off the lamp. Do you know the last thing I saw? Your hand. Then you switched off the light. I was still looking at you."
     },
     {
-     "src": "manga/c1_09.jpg",
-     "alt": "Aka and the Rival cross swords. Ryo falls, stands up again, and attacks together with Aka. Again! HARDER! Why do you keep getting up? You never finish anything. I know. I'm trying something new today. Then finish it WITH me!"
+     "src": "manga/c1_f1.jpg",
+     "alt": "Aka throws herself between Ryo and the sword and knocks it away. The Rival looks down at them. His unfinished hand, only pencil lines, is shaking. We are not done, you and I! Half a face. Half a coat. And one arm that aches, because you never decided what it was for."
+    },
+    {
+     "src": "manga/c1_f2.jpg",
+     "alt": "Aka and the Rival run at each other and fight, very fast. Sword against sword, face to face, both are almost smiling. You waited for this too. Every single day."
+    },
+    {
+     "src": "manga/c1_f3.jpg",
+     "alt": "The Rival drives his sword into the ground. A black wave rises over Ryo. He draws a red line against it, and his arm turns pale, but he stops halfway. The line breaks and the wave takes him. What if it's wrong? Unfinished. Again."
+    },
+    {
+     "src": "manga/c1_f4.jpg",
+     "alt": "The Rival raises his sword over Ryo. Aka throws herself in front of him and is hurled away. On one knee, she points at the enemy. Seven years I imagined this. You will not make it short! Again! HARDER! AKA! I'm fine. Look at HIM, idiot!"
+    },
+    {
+     "src": "manga/c1_f5.jpg",
+     "alt": "Silence. Ryo looks at the Rival, really looks, and sees the unfinished arm shaking. He takes his pen and stands up. He isn't angry. It hurts. Why do you keep getting up? You never finish anything. I know. I'm trying something new today."
+    },
+    {
+     "src": "manga/c1_f6.jpg",
+     "alt": "Aka laughs and shouts to him. Ryo draws one long red line, without stopping, and his hand becomes a pale outline. Aka runs up on the line, high above the wave. Then finish it WITH me! To the end!"
+    },
+    {
+     "src": "manga/c1_f7.jpg",
+     "alt": "A white cut and a red stroke cross in one huge X and split the black wave. The Rival smiles with closed eyes. Then he kneels under a rain of ink. So that is how it ends. One cut, Ryo. Finish him."
     },
     {
      "src": "manga/c1_10.jpg",
@@ -130,7 +154,7 @@ window.MANGA = {
     },
     {
      "src": "manga/c2_04.jpg",
-     "alt": "A long red pencil scratches over the floor. The Proofreader comes. Ryo and Aka hide in a scribble and hold their breath. The Proofreader. He removes mistakes. Don't breathe. If he sees us, we were never drawn."
+     "alt": "A long red pencil scratches over the floor. The Proofreader comes. Ryo and Aka hide in a scribble and hold their breath. The Proofreader. Don't breathe. If he sees us, we were never drawn."
     },
     {
      "src": "manga/c2_b4.jpg",
@@ -138,7 +162,7 @@ window.MANGA = {
     },
     {
      "src": "manga/c2_c2.jpg",
-     "alt": "The Proofreader crosses out an old drawing: Ryo and Aka on their first bridge. Flakes of ink fly from Aka. The paper is empty, and she does not know the bridge any more. That's us. On our first bridge. You were so angry that it held! What bridge? What he crosses out, she forgets."
+     "alt": "The Proofreader crosses out an old drawing: Ryo and Aka on their first bridge. Flakes of ink fly from Aka. The paper is empty, and she does not know the bridge any more. That's us. On our first bridge. You were so angry that it held! What bridge?"
     },
     {
      "src": "manga/c2_05.jpg",
@@ -166,7 +190,7 @@ window.MANGA = {
     },
     {
      "src": "manga/c2_09.jpg",
-     "alt": "The Rival holds the Proofreader back. Ryo understands: finished things cannot be erased. Aka is silent. The last door opens. Get away! He'll erase you! He can't erase me. You finished me, remember? Finished things can't be erased. That's it! Aka, if I finish you... ...You say that like it's a small thing. Door thirty-one. One door for every letter. It opens by itself."
+     "alt": "The Rival holds the Proofreader back. Ryo understands: finished things cannot be erased. Aka is silent. The last door opens. Get away! He'll erase you! He can't erase me. You finished me, remember? The apple boy... and now you. I finished you both. Aka, if I finish you... ...You say that like it's a small thing. Door thirty-one. One door for every letter. It opens by itself."
     },
     {
      "src": "manga/c2_10.jpg",
