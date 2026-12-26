@@ -17,7 +17,7 @@ window.MANGA = {
     },
     {
      "src": "manga/c1_01.jpg",
-     "alt": "Ryo reads a rejection letter in his attic. In the bookshop Mrs. Hoshi gives him a box with a black pen. Ryo Amari is nineteen. This is rejection letter number thirty-one. “Good lines. No ending.” They all say it. This belonged to Sorei. The greatest who ever drew. He vanished before his last chapter. Finish something with it. A black pen with a red nib. It is warm, as if someone had only just put it down."
+     "alt": "Ryo reads a rejection letter in his attic. In the bookshop Mrs. Hoshi gives him a box with a black pen. Ryo Amari is nineteen. This is rejection letter number thirty-one. “Good lines. No ending.” They all say it. This belonged to Sorei. He vanished before his last chapter. Finish something with it. A black pen with a red nib. It is warm, as if someone had only just put it down."
     },
     {
      "src": "manga/c1_a2.jpg",
@@ -49,7 +49,7 @@ window.MANGA = {
     },
     {
      "src": "manga/c1_06.jpg",
-     "alt": "Scribblers throw ink. Ryo draws a circle as a shield. Later he and Aka sit and talk. Scribblers! They throw ink from where my sword can't reach. Then we'll give it back to them! Do you remember the last thing you drew of me? My sword, going up. For seven years."
+     "alt": "Scribblers throw ink. Ryo draws a circle as a shield. Later he and Aka sit and talk. Scribblers. That is what your anger looks like. Then it's me they want. Stay close! Do you remember the last thing you drew of me? My sword, going up. For seven years."
     },
     {
      "src": "manga/c1_a4.jpg",
@@ -77,7 +77,7 @@ window.MANGA = {
     },
     {
      "src": "manga/c1_11.jpg",
-     "alt": "The Rival is complete, smiles, and dissolves into petals. Ryo and Aka stay behind. ...Oh. It doesn't hurt. One more thing. You need a name. ...Yes. That is a good one. Thank you for the ending. He was the only one who waited as long as I did."
+     "alt": "The Rival is complete, smiles, and dissolves into petals. Ryo and Aka stay behind. ...Oh. It doesn't hurt. One more thing. You need a name. Kaito. ...Yes. That is a good one. Thank you for the ending. He was the only one who waited as long as I did."
     },
     {
      "src": "manga/c1_a7.jpg",
@@ -89,7 +89,7 @@ window.MANGA = {
     },
     {
      "src": "manga/c1_a8.jpg",
-     "alt": "A girl on a crowded train reads his story. Then she looks out of the window: the heroes on the posters have no faces. Does she win? By evening there were nine. END OF CHAPTER 1"
+     "alt": "A girl on a crowded train reads his story. Then she looks out of the window: the heroes on the posters have no faces. Does she win? By evening, nine heroes had no face. END OF CHAPTER 1"
     }
    ]
   },
@@ -113,8 +113,12 @@ window.MANGA = {
      "alt": "Ryo alone at night with the phone. He turns it face down. Black ink rises from his page. “They love your story, Amari. Now they want something darker.” “And they voted. They want the heroine to die.” Dad. Four missed calls. He writes them a promise. He tells nobody what it says. Tonight, the paper is black."
     },
     {
+     "src": "manga/c2_c1.jpg",
+     "alt": "Ryo stands alone in the dark. A red scarf appears, then Aka steps into the light. On the door beside her are a few scratches. White ink. Black paper. This isn't the street. I said tomorrow night. I'm late. I know. But you came back. That is new."
+    },
+    {
      "src": "manga/c2_02.jpg",
-     "alt": "Ryo stands in an endless dark corridor of doors. Aka is counting them. White ink. Black paper. This isn't the street. I can hardly see the end of my own pen. Twenty-eight. Twenty-nine. Thirty. I'm counting the doors, so I don't lose those too."
+     "alt": "Ryo stands in an endless dark corridor of doors. Aka is counting them. They asked you for a frightening story. You said yes. I can hardly see the end of my own pen. Twenty-eight. Twenty-nine. Thirty. I'm counting the doors, so I don't lose those too."
     },
     {
      "src": "manga/c2_b3.jpg",
@@ -122,19 +126,23 @@ window.MANGA = {
     },
     {
      "src": "manga/c2_03.jpg",
-     "alt": "The Struck stand in the dark. Ryo draws a light and Aka can hit them. Then she repeats her old joke. Someone is standing there. The Struck. You can only hit them in the light. Then I'll draw them a light. Try to keep up, author. You said that on the rooftops. ...Did I?"
+     "alt": "The Struck stand in the dark. Ryo draws a light and Aka can hit them. Then she repeats her old joke. That's the baker's son. I crossed him out. You crossed them all out. They stayed here, in the dark. Then I'll bring them some light. Try to keep up, author. You said that on the rooftops. ...Did I?"
     },
     {
      "src": "manga/c2_04.jpg",
-     "alt": "A long red pencil scratches over the floor. The Proofreader comes. Ryo and Aka hide in a scribble and hold their breath. The Proofreader. He removes mistakes. He walks to the light. Draw us somewhere dark!"
+     "alt": "A long red pencil scratches over the floor. The Proofreader comes. Ryo and Aka hide in a scribble and hold their breath. The Proofreader. He removes mistakes. Don't breathe. If he sees us, we were never drawn."
     },
     {
      "src": "manga/c2_b4.jpg",
      "alt": "The apple boy stands before the Proofreader. The red line slides off him like a ribbon. The apple boy! What is he doing? He couldn't cross him out! The boy with the apples! ...What boy?"
     },
     {
+     "src": "manga/c2_c2.jpg",
+     "alt": "The Proofreader crosses out an old drawing: Ryo and Aka on their first bridge. Flakes of ink fly from Aka. The paper is empty, and she does not know the bridge any more. That's us. On our first bridge. You were so angry that it held! What bridge? What he crosses out, she forgets."
+    },
+    {
      "src": "manga/c2_05.jpg",
-     "alt": "They walk through the archive. Aka finds a child's drawing of herself and does not recognise it. Our first bridge. You were so angry. I would like to remember that. It sounds nice. Who is she? She looks angry. ...Aka. That's you. No. I would remember."
+     "alt": "They walk through the archive. Aka finds a child's drawing of herself and does not recognise it. My first line. You ran across it. I would like to remember that. It sounds nice. Who is she? She looks angry. ...Aka. That's you. No. I would remember."
     },
     {
      "src": "manga/c2_06.jpg",
@@ -142,15 +150,15 @@ window.MANGA = {
     },
     {
      "src": "manga/c2_07.jpg",
-     "alt": "Aka attacks, Ryo only shields himself, then lays down his pen. She lowers her sword. Fight back! Why don't you fight back? Because I already hurt you once. I closed the notebook. Stop looking at me like that! Put the sword down when you're ready. I'll be here. I don't know you. But you had six chances to hit me, and you didn't. Six. I counted."
+     "alt": "Aka attacks, Ryo only shields himself, then lays down his pen. She lowers her sword. Fight back! Why don't you fight back? Because I already hurt you once. I closed the notebook. Stop looking at me like that! Put the sword down when you're ready. I'll be here. You had six chances to hit me, and you didn't. Six. I counted."
     },
     {
      "src": "manga/c2_b5.jpg",
-     "alt": "Aka reads Ryo's promise to the readers. We do not see what it says. She gives it back and points into the dark. What is that paper? My promise to the readers. It says... Is that me? ...Yes. Walk in front. Where I can see that pen."
+     "alt": "Aka reads Ryo's promise to the readers: she lives. She gives it back and points into the dark. What is that paper? My promise to the readers. “She lives.” ...Is that me? Yes. Nobody voted for it. I wrote it anyway. Then you are brave. Or very bad at your job. Walk in front."
     },
     {
      "src": "manga/c2_08.jpg",
-     "alt": "The Proofreader runs. The doors are locked. At the last door the Rival's greatsword stops the red pencil. This one is locked too! Keep running! Good evening. You look terrible."
+     "alt": "The Proofreader runs. The doors are locked. At the last door the Rival's greatsword stops the red pencil. This one is locked too! Keep running! Good evening. You look terrible. Kaito?!"
     },
     {
      "src": "manga/c2_b6.jpg",
@@ -158,7 +166,7 @@ window.MANGA = {
     },
     {
      "src": "manga/c2_09.jpg",
-     "alt": "The Rival holds the Proofreader back. Ryo understands: finished things cannot be erased. Aka is silent. The last door opens. Get away! He'll erase you! He can't erase me. You finished me, remember? Finished things can't be erased. That's it! Aka, if I finish you... ...You say that like it's a small thing. Door thirty-one opens. By itself."
+     "alt": "The Rival holds the Proofreader back. Ryo understands: finished things cannot be erased. Aka is silent. The last door opens. Get away! He'll erase you! He can't erase me. You finished me, remember? Finished things can't be erased. That's it! Aka, if I finish you... ...You say that like it's a small thing. Door thirty-one. One door for every letter. It opens by itself."
     },
     {
      "src": "manga/c2_10.jpg",
@@ -169,16 +177,28 @@ window.MANGA = {
      "alt": "The stamp crashes down. The Editor speaks with Ryo's voice. Aka, almost erased, steps in front of Ryo. Drawings don't pay rent. I'll close the notebook again. I always do. That's... my voice. I don't know his name. I don't even know mine. But I know where I stand."
     },
     {
+     "src": "manga/c2_c3.jpg",
+     "alt": "Ryo takes his pen and stands up. Aka, almost gone, grins at him. Together they strike the Editor, and his stamp breaks. That voice is mine. So I decide what it says. Then finish it WITH me!"
+    },
+    {
      "src": "manga/c2_b7.jpg",
-     "alt": "The beaten Editor sinks over his desk. One letter floats down to Ryo. He opens it. I never wrote these. Thirty-one people did. I am only what you heard. You only ever read the first line. I stopped at “We cannot publish this.” Then read the rest. Dear Mr. Amari,  we cannot publish this. It has no ending.  It is the best thing we have read this year.  Please send us the ending."
+     "alt": "The beaten Editor sinks over his desk. One letter floats down to Ryo. He opens it. I never wrote these. Thirty-one people did. You only ever read the first line. I stopped at “We cannot publish this.” Then read the rest. Dear Mr. Amari,  we cannot publish this. It has no ending.  It is the best thing we have read this year.  Please send us the ending."
     },
     {
      "src": "manga/c2_b8.jpg",
      "alt": "The same kitchen, seven years ago, to the end: the father sits down beside the boy and asks. The boy has already closed his notebook. Drawings don't pay rent, Ryo. So you'd better make it a good one. Well? Does she win? He had already stopped listening. Seven years late, he hears the rest."
     },
     {
+     "src": "manga/c2_c4.jpg",
+     "alt": "No words. The father waits for an answer. He lifts his hand toward the boy and stops. Then he takes his bag and looks back from the door. The boy never sees it. "
+    },
+    {
      "src": "manga/c2_b9.jpg",
      "alt": "Ryo kneels among the fallen letters, cries, smiles, and signs his page with one red stroke. Every time, he had only read the first line. I've never signed anything before."
+    },
+    {
+     "src": "manga/c2_c5.jpg",
+     "alt": "No words. The light of the red line reaches Aka. A scarf over the roofs, an apple, a bridge of one line. She is whole again, and she cries in her sleep. "
     },
     {
      "src": "manga/c2_b10.jpg",
@@ -190,7 +210,7 @@ window.MANGA = {
     },
     {
      "src": "manga/c2_b11.jpg",
-     "alt": "Morning. Ryo has signed his page and calls his father. The girl reads and laughs through tears. Mrs. Hoshi remembers. The black pen is warm again. Morning. In the corner of the page, in red, is his own name. Dad? ...You asked me something once. A week later, it is in print. There WAS a book. The last one. He never finished it, dear. If he finishes her story, nothing can ever erase her. And she will never need him again. If he doesn't, she stays. END OF CHAPTER 2"
+     "alt": "Morning. Ryo has signed his page and calls his father. The girl reads and laughs through tears. Mrs. Hoshi remembers. The black pen is warm again. Morning. In the corner of the page, in red, is his own name. Dad? ...You asked me something once. A week later. There WAS a book! He never finished it, dear. If he finishes her story, nothing can ever erase her. And she will never need him again. If he doesn't, she stays. END OF CHAPTER 2"
     }
    ]
   }
