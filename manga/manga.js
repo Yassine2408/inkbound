@@ -69,7 +69,7 @@ window.MANGA = {
     },
     {
      "src": "manga/c1_f1.jpg",
-     "alt": "Aka throws herself between Ryo and the sword and knocks it away. The Rival looks down at them. His unfinished hand, only pencil lines, is shaking. We are not done, you and I! Half a face. Half a coat. And one arm that aches, because you never decided what it was for."
+     "alt": "Aka throws herself between Ryo and the sword and holds it back, blade against blade. The Rival looks past her. His unfinished hand, only pencil lines, is shaking. We are not done, you and I! Half a face. Half a coat. And one arm that aches, because you never decided what it was for."
     },
     {
      "src": "manga/c1_f2.jpg",
